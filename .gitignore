@@ -1,0 +1,15 @@
+# Data — do not publish raw datasets
+source/
+data/*.csv
+*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
